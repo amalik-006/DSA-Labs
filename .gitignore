@@ -1,0 +1,29 @@
+# Compiled executables
+ta
+task1
+task2
+task3
+
+# Build directory
+build/
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.out
+*.exe
+*.stackdump
+
+# Core dumps
+core
+core.*
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
