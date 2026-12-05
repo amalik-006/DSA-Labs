@@ -1,0 +1,10 @@
+# Compiled executables
+avl_trees
+graphs
+
+# Object and output files
+*.o
+*.out
+
+# Debug files
+*.exe
