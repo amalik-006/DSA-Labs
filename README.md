@@ -15,3 +15,4 @@ Consolidated repository of Data Structures and Algorithms lab work.
 - [Lab 10](Lab10/)
 - [Lab 11](Lab11/)
 - [Lab 12](Lab12/)
+- [Lab 13](Lab13/)
